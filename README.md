@@ -1,9 +1,21 @@
 ## Hi there 👋
 
-<!--
-**pkunapuli1989/## 🛠️ Technical Skills
+# 👋 Hi there, I'm Priyanka Kunapuli!
 
-### ☁️ Cloud & Platforms
+### 🚀 Site Reliability Engineer | DevOps | AWS Cloud Engineering
+
+IT professional with **10+ years of experience** in enterprise application operations, middleware administration, production support, infrastructure management and application reliability.
+
+Experienced in Oracle WebLogic, Linux/UNIX, shell scripting, AWS, Docker, Kubernetes, Jenkins, GitHub Actions and enterprise monitoring tools.
+
+Passionate about cloud-native technologies, automation, CI/CD pipelines, infrastructure reliability and modern DevOps practices.
+
+---
+
+## 🛠️ Technical Skills
+
+### ☁️ Cloud & Infrastructure
+- Amazon Web Services (AWS)
 - AWS EC2
 - AWS S3
 - AWS EKS
@@ -14,7 +26,7 @@
 - Kubernetes
 - Containerized Application Workloads
 - Kubernetes Workload Operations
-- Private Container Registry Concepts
+- Container Registry Concepts
 
 ### ⚙️ DevOps & CI/CD
 - Jenkins
@@ -22,8 +34,9 @@
 - Git
 - CVS
 - Apache Ant
-- WAR/EAR Deployments
+- CI/CD Pipeline Concepts
 - Build & Release Management
+- WAR/EAR Deployments
 
 ### 📊 Monitoring & Observability
 - Splunk
@@ -35,12 +48,12 @@
 - Performance Monitoring
 - Alert & Incident Investigation
 
-### 🖥️ Operating Systems & Scripting
+### 💻 Programming & Operating Systems
+- Python
+- Bash / Shell Scripting
 - Linux
 - UNIX
 - Windows Server
-- Bash / Shell Scripting
-- Python
 - Operational Automation
 - Backup & Code Distribution Automation
 
@@ -48,40 +61,62 @@
 - Oracle WebLogic 11g / 14c
 - Oracle Data Integrator (ODI)
 - Apache Tomcat
-- JMS
+- Java Application Deployment
 - JDBC
+- JMS
 - WebLogic Domains & Managed Servers
 - WebLogic Clustering
-- Java Application Deployment
 - Application Runtime Troubleshooting
 
-### 🚀 Site Reliability Engineering (SRE)
+### 🔐 SRE & Production Operations
 - Production Support (L2/L3)
 - Incident Management
+- Troubleshooting & Service Restoration
 - Root Cause Analysis Support
 - Service Availability & Reliability
-- Troubleshooting & Service Restoration
 - Health Monitoring
 - Change & Release Management
-- Production Environment Operations
-
-### 🔐 Infrastructure & Security Fundamentals
 - TLS / SSL Certificate Troubleshooting
 - Server Configuration
-- Access & Permissions
-- Environment & Deployment Controls
 
-### 🎓 Certifications
-- Oracle Certified WebLogic Administrator (2015)** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🎯 Currently Learning & Exploring
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AWS Cloud Engineering
+- Docker Containerization
+- Kubernetes Administration
+- Jenkins CI/CD Pipelines
+- GitHub Actions Automation
+- Cloud-Native Application Deployment
+- Infrastructure Automation
+- DevOps Best Practices
+
+---
+
+## 🏅 Certifications
+
+- Oracle Certified WebLogic Administrator – Oracle Corporation (2015)
+
+---
+
+## 💼 Professional Experience
+
+- 10+ years of professional IT experience.
+- Enterprise Middleware Administration and Production Operations.
+- Business-critical application support and troubleshooting.
+- WebLogic server administration and application deployments.
+- AWS infrastructure and container technology exposure.
+- Monitoring, incident investigation and operational automation.
+- Experience working across production and non-production environments.
+
+---
+
+## 🤝 Let's Connect
+
+- **GitHub:** [@pkunapuli1989](https://github.com/pkunapuli1989)
+- **LinkedIn:** [Priyanka Kunapuli](https://linkedin.com/in/priyanka-kunapuli-43a69aa5/)
+
+---
+
+⭐ *Always learning, building and exploring new technologies in Cloud, DevOps and Site Reliability Engineering!*
